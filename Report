@@ -1,0 +1,47 @@
+# Report - Browser Extension Security
+
+## 🔐 How Browser Extensions Pose Security Risks
+- Some malicious extensions can steal personal data, browsing history, or even saved passwords.
+- They may insert unwanted ads, redirect traffic, or act as spyware.
+- Broad permissions allow them to manipulate web pages and capture keystrokes.
+
+## ⚠️ Suspicious Permissions to Watch For
+- Read and change all data on websites visited.
+- Access to clipboard or keylogging activities.
+- Background activity even when not in use.
+
+## 🛡 Best Practices for Safe Extension Use
+- Always install from **Chrome Web Store / Firefox Add-ons** official sources.
+- Check **publisher reputation and reviews** before installing.
+- Regularly audit installed extensions and remove unused ones.
+- Keep extensions updated from official sources only.
+
+## ❓ Interview Questions
+1. How can browser extensions pose security risks?  
+   ➝ They can access sensitive browsing data, inject malware, or steal credentials.
+
+2. What permissions should raise suspicion?  
+   ➝ “Read and change all data on all websites”, clipboard access, unnecessary location tracking.
+
+3. How to safely install browser extensions?  
+   ➝ From trusted stores only, after reviewing publisher details and permissions.
+
+4. What is extension sandboxing?  
+   ➝ A method to isolate extensions to limit the damage they can cause if malicious.
+
+5. Can extensions steal passwords?  
+   ➝ Yes, if they have access to page content or keystrokes, they can capture credentials.
+
+6. How to update extensions securely?  
+   ➝ Use official browser updates or stores, never third-party sources.
+
+7. Difference between extensions and plugins?  
+   ➝ Extensions enhance browser features, plugins are separate software components.
+
+8. How to report malicious extensions?  
+   ➝ Use the browser’s “Report Abuse” option or contact the store’s support team.
+
+---
+
+## ✅ Conclusion
+By identifying and removing unnecessary or suspicious browser extensions, we significantly reduce the risk of **malware infections, data theft, and privacy invasion**. Regular auditing is a key part of browser security hygiene.
